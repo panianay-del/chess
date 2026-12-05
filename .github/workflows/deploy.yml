@@ -18,7 +18,7 @@ jobs:
       - name: Install full Stockfish 19
         run: |
           mkdir -p site/engine
-          cp index.html labels.js maia.js maia-moves.json LICENSE README.md site/
+          cp index.html pieces.css labels.js maia.js maia-moves.json LICENSE README.md site/
           base=https://github.com/nmrugg/stockfish.js/releases/download/v19.0.1
           for f in stockfish-19-single.js stockfish-19-single.wasm; do
             curl -fL --retry 3 "$base/$f" -o "site/engine/$f"
